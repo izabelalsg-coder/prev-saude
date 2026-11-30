@@ -1,30 +1,6 @@
 {
   "noticias": [
     {
-      "id": "Conjur_https://conjur.com.br/2026-nov-29/tj-mg-obriga-plano-de-fornecer-medicamento-para-tratamento-domiciliar/",
-      "tag": "Conjur",
-      "titulo": "Plano deve fornecer medicamento para tratamento domiciliar, diz TJ-MG",
-      "fonte": "Conjur",
-      "resumo": "A falta de previsão no rol da Agência Nacional de Saúde Suplementar (ANS) não justifica a negativa de medicamento prescrito por médico com urgência, porque a lista serve apenas como referência básica de cobertura a planos de saúde. Com esse entendimento, a 17ª Câmara Cível do Tribunal de Justiça de ",
-      "link": "https://conjur.com.br/2026-nov-29/tj-mg-obriga-plano-de-fornecer-medicamento-para-tratamento-domiciliar/",
-      "data": "29/11/2026",
-      "hora": "15:33",
-      "ts": 1795966423000,
-      "favorito": false
-    },
-    {
-      "id": "Conjur_https://conjur.com.br/2026-nov-29/atestmed-recorrer-antes-de-pedir-a-reanalise-faz-perder-a-reanalise/",
-      "tag": "Conjur",
-      "titulo": "Atestmed: recorrer antes de pedir faz perder a reanálise",
-      "fonte": "Conjur",
-      "resumo": "A Portaria Conjunta MPS/INSS nº 54, publicada no Diário Oficial da União de 6 de novembro de 2026, alterou as regras do auxílio por incapacidade temporária concedido por análise documental, o Atestmed.1 A mudança foi noticiada como uma &#8220;segunda chance&#8221; para o segurado. É, mas com uma con",
-      "link": "https://conjur.com.br/2026-nov-29/atestmed-recorrer-antes-de-pedir-a-reanalise-faz-perder-a-reanalise/",
-      "data": "29/11/2026",
-      "hora": "14:21",
-      "ts": 1795962089000,
-      "favorito": false
-    },
-    {
       "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-se",
       "tag": "Anvisa",
       "titulo": "Anvisa proíbe tirzepatida e retatrutida sem registro",
@@ -34,6 +10,30 @@
       "data": "26/11/2026",
       "hora": "12:13",
       "ts": 1795705980000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semagluti",
+      "tag": "Anvisa",
+      "titulo": "Anvisa aprova primeira caneta de semaglutida sintética para emagrecer",
+      "fonte": "Agência Brasil / Saúde",
+      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) publicou nesta segunda-feira (30),  no Diário Oficial da União , o registro do primeiro medicamento de semaglutida sintética com indicação na bula para perda e controle de peso.   \n\n  O Moduclick foi registrado a partir da comparação com dois medic",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer",
+      "data": "30/11/2026",
+      "hora": "11:44",
+      "ts": 1796049840000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos",
+      "tag": "Economia",
+      "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
+      "fonte": "Agência Brasil / Economia",
+      "resumo": "A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil. O",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
+      "data": "29/11/2026",
+      "hora": "17:24",
+      "ts": 1795983840000,
       "favorito": false
     },
     {
@@ -85,27 +85,87 @@
       "favorito": false
     },
     {
-      "id": "Conjur_https://conjur.com.br/2026-nov-29/trf5-afasta-decisao-que-obrigava-desmontagem-de-capela-historica-em-praia-de-se",
+      "id": "Conjur_https://conjur.com.br/2026-nov-30/tres-decadas-depois-da-sumula-112-a-fianca-bancaria-suspende-o-credito-tributar",
       "tag": "Conjur",
-      "titulo": "TRF-5 afasta decisão que obrigava realocação de capela histórica",
+      "titulo": "Três décadas depois da Súmula 112, fiança bancária suspende crédito tributário",
       "fonte": "Conjur",
-      "resumo": "A 3ª Turma do Tribunal Regional Federal da 5ª Região reformou uma sentença que determinou a desmontagem e realocação da Capela de Nossa Senhora da Boa Viagem, localizada na Praia do Saco, no município sergipano de Estância. Após a decisão de primeiro grau, a construção recebeu parecer favorável do C",
-      "link": "https://conjur.com.br/2026-nov-29/trf5-afasta-decisao-que-obrigava-desmontagem-de-capela-historica-em-praia-de-se/",
-      "data": "29/11/2026",
-      "hora": "14:32",
-      "ts": 1795962738000,
+      "resumo": "Desde 4 de setembro de 2026, a carta de fiança bancária pode suspender a exigibilidade do crédito tributário. A Lei Complementar 236/2026 acrescentou ao artigo 151 do Código Tributário Nacional o inciso X, que atribui esse efeito à aceitação, pelo credor, do seguro garantia ou da fiança bancária ofe",
+      "link": "https://conjur.com.br/2026-nov-30/tres-decadas-depois-da-sumula-112-a-fianca-bancaria-suspende-o-credito-tributario/",
+      "data": "30/11/2026",
+      "hora": "20:22",
+      "ts": 1796070161000,
       "favorito": false
     },
     {
-      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-d",
+      "id": "Conjur_https://conjur.com.br/2026-nov-30/stf-analisara-prazo-para-acoes-por-danos-morais-indiretos-na-justica-do-trabalh",
+      "tag": "STF",
+      "titulo": "STF vai fixar prazo para ações por danos morais indiretos na Justiça do Trabalho",
+      "fonte": "Conjur",
+      "resumo": "O Supremo Tribunal Federal vai decidir qual é o prazo em que familiares podem ajuizar ações com pedido de indenização por danos morais em decorrência da morte de um trabalhador. A controvérsia teve repercussão geral reconhecida (Tema 1.495) por unanimidade no Plenário virtual. A questão envolve os c",
+      "link": "https://conjur.com.br/2026-nov-30/stf-analisara-prazo-para-acoes-por-danos-morais-indiretos-na-justica-do-trabalho/",
+      "data": "30/11/2026",
+      "hora": "19:54",
+      "ts": 1796068494000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-pa",
+      "tag": "Justiça",
+      "titulo": "Dino segue Moraes e vota por manter passaportes de Flávio suspensos",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "O ministro Flavio Dino, do Supremo Tribunal Federal (STF), votou nesta segunda-feira (30) por manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro.    \n\n  Dino seguiu integralmente o voto do  relato",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos",
+      "data": "30/11/2026",
+      "hora": "16:25",
+      "ts": 1796066700000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-po",
+      "tag": "Política",
+      "titulo": "Governo cria grupo para coordenar posse presidencial de 2027",
+      "fonte": "Agência Brasil / Política",
+      "resumo": "A primeira-dama Rosângela Lula da Silva será a coordenadora-geral do grupo que vai organizar a cerimônia de posse do presidente da República, Luiz Inácio Lula da Silva, e do vice, Geraldo Alckmin,  marcada para 5 de janeiro de 2027 .   \n\n A portaria que define o Grupo de Coordenação da Cerimônia de ",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027",
+      "data": "30/11/2026",
+      "hora": "15:30",
+      "ts": 1796063400000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforc",
+      "tag": "Justiça",
+      "titulo": "Dino dá cinco dias para governo reforçar combate a queimadas no Pará",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de cinco dias para que o governo federal reforce sua atuação direta contra as queimadas nos estados do Pará e Maranhão, incluindo a mobilização de efetivos da Força Nacional e das Forças Armadas.   \n\n  Dino destacou dados do Instit",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para",
+      "data": "30/11/2026",
+      "hora": "13:27",
+      "ts": 1796056020000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/morre-eunicio-oliveira-deputado-fede",
+      "tag": "Política",
+      "titulo": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado",
+      "fonte": "Agência Brasil / Política",
+      "resumo": "O deputado federal Eunício Oliveira (MDB-CE) morreu nesse domingo (29), em Brasília, aos 74 anos. Segundo a assessoria do parlamentar, ao longo dos últimos meses ele enfrentou um longo tratamento contra leucemia e mielodisplasia (grupo de doenças que afeta a medula óssea).  O velório foi agendado pa",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/morre-eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado",
+      "data": "30/11/2026",
+      "hora": "09:20",
+      "ts": 1796041200000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-p",
       "tag": "Economia",
-      "titulo": "Distribuidoras de energia oferecem descontos para renegociar dívidas",
+      "titulo": "Empresas têm até esta segunda para pagar 1ª parcela do décimo terceiro",
       "fonte": "Agência Brasil / Economia",
-      "resumo": "As distribuidoras de energia elétrica iniciaram campanhas de renegociação de dívidas, com condições especiais para consumidores que buscam regularizar débitos com os recursos do décimo terceiro salário.  A  primeira parcela  do benefício deve ser paga até a próxima segunda-feira (30).   \n\n As campan",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas",
-      "data": "27/11/2026",
-      "hora": "19:40",
-      "ts": 1795819200000,
+      "resumo": "Empresas e órgãos públicos têm até esta segunda-feira (30) para pagar a primeira parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação.   \n\n  Segundo o ",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-pagar-1a-parcela-do-decimo-terceiro",
+      "data": "30/11/2026",
+      "hora": "07:47",
+      "ts": 1796035620000,
       "favorito": false
     },
     {
@@ -121,42 +181,6 @@
       "favorito": false
     },
     {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-prorroga-por-60-dias-investigac",
-      "tag": "Justiça",
-      "titulo": "Fachin prorroga por 60 dias investigação da PF sobre filme Dark Horse",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, concedeu mais 60 dias de prazo à Polícia Federal (PF) para que conclua a investigação sobre a produção do filme  Dark Horse , cinebiografia do ex-presidente Jair Bolsonaro.    \n\n A prorrogação foi assinada na quinta-feira (26) e ",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-prorroga-por-60-dias-investigacao-da-pf-sobre-filme-dark-horse",
-      "data": "27/11/2026",
-      "hora": "12:49",
-      "ts": 1795794540000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/tse-prepara-medida-contra-infiltracao-",
-      "tag": "Justiça",
-      "titulo": "TSE prepara medida contra infiltração do crime organizado nas eleições",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, criou grupo de trabalho para propor medidas de prevenção ao envolvimento do crime organizado no processo eleitoral.    \n\n A portaria que criou o colegiado foi publicada na quinta-feira (26). Coordenado pela juíza auxil",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/tse-prepara-medida-contra-infiltracao-do-crime-organizado-nas-eleicoes",
-      "data": "27/11/2026",
-      "hora": "10:15",
-      "ts": 1795785300000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pgr-denuncia-deputado-gustavo-gayer-po",
-      "tag": "Justiça",
-      "titulo": "PGR denuncia deputado Gustavo Gayer por desvio de cota parlamentar",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "A Procuradoria-Geral da República (PGR) apresentou ao Supremo Tribunal Federal (STF) denúncia contra o deputado Gustavo Gayer (PL-GO), na qual o acusou de chefiar esquema de desvio da cota parlamentar, verba pública destinada ao custeio da atividade do gabinete.     \n\n O deputado - que foi eleito em",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pgr-denuncia-deputado-gustavo-gayer-por-desvio-de-cota-parlamentar",
-      "data": "26/11/2026",
-      "hora": "11:49",
-      "ts": 1795704540000,
-      "favorito": false
-    },
-    {
       "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/apos-24-anos-politica-de-saude-de-povos-in",
       "tag": "Saúde",
       "titulo": "Após 24 anos, política de saúde de povos indígenas é atualizada",
@@ -166,30 +190,6 @@
       "data": "26/11/2026",
       "hora": "10:32",
       "ts": 1795699920000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-mantem-indicacao-previa-de-valor-e",
-      "tag": "STF",
-      "titulo": "STF mantém indicação prévia de valor em ações trabalhistas",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O Supremo Tribunal Federal (STF) decidiu nesta quarta-feira (25) que as reclamações trabalhistas devem indicar o valor da indenização pretendida ao serem apresentadas à Justiça.    \n\n A Corte julgou uma Ação Direta de Inconstitucionalidade (ADI) protocolada pela Ordem dos Advogados do Brasil (OAB) e",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-mantem-indicacao-previa-de-valor-em-acoes-trabalhistas",
-      "data": "25/11/2026",
-      "hora": "20:35",
-      "ts": 1795649700000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-autoriza-debora-do-batom-compar",
-      "tag": "Justiça",
-      "titulo": "Moraes autoriza Débora do Batom a comparecer à apresentação do filho",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou a cabelereira Débora Rodrigues dos Santos, conhecida como Débora do Batom, a comparecer à Cantata de Natal de seu filho.    \n\n Débora está em prisão domiciliar e foi condenada a 14 anos de prisão por participar dos atos gol",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-autoriza-debora-do-batom-comparecer-apresentacao-do-filho",
-      "data": "25/11/2026",
-      "hora": "20:19",
-      "ts": 1795648740000,
       "favorito": false
     },
     {
@@ -203,32 +203,8 @@
       "hora": "19:33",
       "ts": 1795645980000,
       "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-determina-apreensao-de-suplementos-",
-      "tag": "Anvisa",
-      "titulo": "Anvisa determina apreensão de suplementos alimentares",
-      "fonte": "Agência Brasil / Saúde",
-      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou a apreensão de todos os suplementos alimentares à venda na empresa Vinicius Morais Advisor Empresarial Ltda.  Os produtos são comercializados na loja Four Fitness Suplementos, na plataforma Shopee, e incluem produtos das marcas Growup, G",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-determina-apreensao-de-suplementos-alimentares-0",
-      "data": "25/11/2026",
-      "hora": "12:51",
-      "ts": 1795621860000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/efeito-americanas-ccj-do-senado-tipi",
-      "tag": "Política",
-      "titulo": "Efeito Americanas: CCJ do Senado tipifica crime de fraude contábil",
-      "fonte": "Agência Brasil / Política",
-      "resumo": "Em resposta ao escândalo das Lojas Americanas, a Comissão de Constituição e Justiça (CCJ) do Senado aprovou, nesta quarta-feira (25), projeto de lei (PL) que tipifica o crime de fraude contábil usado para esconder a real situação financeira de uma empresa com ações na bolsa de valores.   \n\n  O  text",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/efeito-americanas-ccj-do-senado-tipifica-crime-de-fraude-contabil",
-      "data": "25/11/2026",
-      "hora": "10:39",
-      "ts": 1795613940000,
-      "favorito": false
     }
   ],
-  "atualizado": "29/11/2026 às 17:24",
-  "total": 19
+  "atualizado": "30/11/2026 às 21:55",
+  "total": 17
 }
