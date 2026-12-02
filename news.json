@@ -1,18 +1,6 @@
 {
   "noticias": [
     {
-      "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-se",
-      "tag": "Anvisa",
-      "titulo": "Anvisa proíbe tirzepatida e retatrutida sem registro",
-      "fonte": "Agência Brasil / Saúde",
-      "resumo": "A  Agência Nacional de Vigilância Sanitária (Anvisa)  determinou a apreensão dos  medicamentos  TZ Gold (tirzepatida 20 mg/0,6 mL), Retatrutide (Ayus Genetics, 20 mg/1ml) e GHK-CU (Ayus Genetics, 100 mg). A  resolução  foi publicada nesta quinta-feira (26) no  Diário Oficial da União .    \n\n Em nota",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-proibe-tirzepatida-e-retatrutida-sem-registro",
-      "data": "26/11/2026",
-      "hora": "12:13",
-      "ts": 1795705980000,
-      "favorito": false
-    },
-    {
       "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semagluti",
       "tag": "Anvisa",
       "titulo": "Anvisa aprova primeira caneta de semaglutida sintética para emagrecer",
@@ -22,30 +10,6 @@
       "data": "30/11/2026",
       "hora": "11:44",
       "ts": 1796049840000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos",
-      "tag": "Economia",
-      "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
-      "fonte": "Agência Brasil / Economia",
-      "resumo": "A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil. O",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
-      "data": "29/11/2026",
-      "hora": "17:24",
-      "ts": 1795983840000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-",
-      "tag": "STF",
-      "titulo": "STF marca para 11 de dezembro análise de súmula sobre pautas-bomba",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, pautou para o dia 11 de dezembro o início do julgamento sobre a  proposta do ministro Gilmar Mendes  para barrar a aprovação de pautas-bomba pelo Congresso.    \n\n Em junho, Mendes propôs que o STF estabeleça uma Súmula Vinculante",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba",
-      "data": "28/11/2026",
-      "hora": "12:33",
-      "ts": 1795879980000,
       "favorito": false
     },
     {
@@ -73,39 +37,135 @@
       "favorito": false
     },
     {
-      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-garante-beneficios-em-novo-gove",
-      "tag": "Política",
-      "titulo": "Lula garante benefícios em novo governo, mas defende revisão",
-      "fonte": "Agência Brasil / Política",
-      "resumo": "O presidente Luiz Inácio Lula da Silva defendeu, nesta sexta-feira (27), uma revisão nos  programas sociais  do governo federal, porque, segundo ele, pessoas estão recebendo benefícios sem ter direito.    \n\n \n “Não haverá hipótese de cortar qualquer benefício do povo pobre e da educação. Agora, tere",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-garante-beneficios-em-novo-governo-mas-defende-revisao",
-      "data": "27/11/2026",
-      "hora": "14:01",
-      "ts": 1795798860000,
-      "favorito": false
-    },
-    {
-      "id": "Conjur_https://conjur.com.br/2026-nov-30/tres-decadas-depois-da-sumula-112-a-fianca-bancaria-suspende-o-credito-tributar",
+      "id": "Conjur_https://conjur.com.br/2026-dez-01/pesquisa-do-cnj-vai-atualizar-perfil-sociodemografico-da-magistratura-brasileir",
       "tag": "Conjur",
-      "titulo": "Três décadas depois da Súmula 112, fiança bancária suspende crédito tributário",
+      "titulo": "Pesquisa do CNJ vai atualizar perfil sociodemográfico da magistratura brasileira",
       "fonte": "Conjur",
-      "resumo": "Desde 4 de setembro de 2026, a carta de fiança bancária pode suspender a exigibilidade do crédito tributário. A Lei Complementar 236/2026 acrescentou ao artigo 151 do Código Tributário Nacional o inciso X, que atribui esse efeito à aceitação, pelo credor, do seguro garantia ou da fiança bancária ofe",
-      "link": "https://conjur.com.br/2026-nov-30/tres-decadas-depois-da-sumula-112-a-fianca-bancaria-suspende-o-credito-tributario/",
-      "data": "30/11/2026",
-      "hora": "20:22",
-      "ts": 1796070161000,
+      "resumo": "Até o dia 21 deste mês, juízas e juízes de todo o país podem participar da nova edição da pesquisa de perfil sociodemográfico lançada pelo Conselho Nacional de Justiça. O levantamento busca conhecer as características demográficas, sociais, acadêmicas e profissionais de quem exerce ou exerceu a magi",
+      "link": "https://conjur.com.br/2026-dez-01/pesquisa-do-cnj-vai-atualizar-perfil-sociodemografico-da-magistratura-brasileira/",
+      "data": "02/12/2026",
+      "hora": "00:45",
+      "ts": 1796172336000,
       "favorito": false
     },
     {
-      "id": "Conjur_https://conjur.com.br/2026-nov-30/stf-analisara-prazo-para-acoes-por-danos-morais-indiretos-na-justica-do-trabalh",
+      "id": "Conjur_https://conjur.com.br/2026-dez-01/stf-flexibiliza-contratacao-de-portuarios-para-adequacao-a-escala-5x2/",
       "tag": "STF",
-      "titulo": "STF vai fixar prazo para ações por danos morais indiretos na Justiça do Trabalho",
+      "titulo": "STF flexibiliza contratação de portuários para adequação à escala 5×2",
       "fonte": "Conjur",
-      "resumo": "O Supremo Tribunal Federal vai decidir qual é o prazo em que familiares podem ajuizar ações com pedido de indenização por danos morais em decorrência da morte de um trabalhador. A controvérsia teve repercussão geral reconhecida (Tema 1.495) por unanimidade no Plenário virtual. A questão envolve os c",
-      "link": "https://conjur.com.br/2026-nov-30/stf-analisara-prazo-para-acoes-por-danos-morais-indiretos-na-justica-do-trabalho/",
+      "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, autorizou os terminais portuários de uso privado e, excepcionalmente, os operadores dos portos organizados (de titularidade pública) a contratar, por prazo indeterminado, trabalhadores não registrados nos órgãos gestores de mão de obra (Og",
+      "link": "https://conjur.com.br/2026-dez-01/stf-flexibiliza-contratacao-de-portuarios-para-adequacao-a-escala-5x2/",
+      "data": "01/12/2026",
+      "hora": "23:51",
+      "ts": 1796169099000,
+      "favorito": false
+    },
+    {
+      "id": "Conjur_https://conjur.com.br/2026-dez-01/emenda-constitucional-no-141-o-divisor-matematicamente-correto/",
+      "tag": "Conjur",
+      "titulo": "Emenda Constitucional nº 141: o divisor matematicamente correto",
+      "fonte": "Conjur",
+      "resumo": "A partir de 16 de dezembro de 2026, quando se tornam exigíveis os dois repousos semanais remunerados instituídos pela Emenda Constitucional nº 141/2026, o valor-hora do mensalista, base da hora extraordinária e de outras parcelas, terá de ser calculado com novo divisor. O artigo 5º do Decreto nº 13.",
+      "link": "https://conjur.com.br/2026-dez-01/emenda-constitucional-no-141-o-divisor-matematicamente-correto/",
+      "data": "01/12/2026",
+      "hora": "23:19",
+      "ts": 1796167194000,
+      "favorito": false
+    },
+    {
+      "id": "Conjur_https://conjur.com.br/2026-dez-01/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-culposa/",
+      "tag": "STF",
+      "titulo": "STF mantém obrigação de reparação integral por ato culposo de improbidade",
+      "fonte": "Conjur",
+      "resumo": "Por maioria de votos, o Plenário do Supremo Tribunal Federal decidiu que a declaração de inconstitucionalidade da improbidade administrativa por ato culposo não extingue a obrigação do responsável de reparar integralmente o dano causado aos cofres públicos. A decisão foi tomada no julgamento de emba",
+      "link": "https://conjur.com.br/2026-dez-01/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-culposa/",
+      "data": "01/12/2026",
+      "hora": "21:44",
+      "ts": 1796161473000,
+      "favorito": false
+    },
+    {
+      "id": "Conjur_https://conjur.com.br/2026-dez-01/ministerio-da-educacao-inclui-lei-de-cotas-em-vagas-remanescentes/",
+      "tag": "Conjur",
+      "titulo": "Lei de Cotas passa a valer para vagas remanescentes em instituições federais",
+      "fonte": "Conjur",
+      "resumo": "O Ministério da Educação (MEC), por meio da Portaria 796, de 6 de novembro, determinou que a Lei de Cotas (Lei 12.711/2012) seja aplicada nos processos seletivos de vagas remanescentes em instituições federais de ensino. A norma altera a regulamentação da política de reserva de vagas e modifica a de",
+      "link": "https://conjur.com.br/2026-dez-01/ministerio-da-educacao-inclui-lei-de-cotas-em-vagas-remanescentes/",
+      "data": "01/12/2026",
+      "hora": "20:52",
+      "ts": 1796158338000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gonet-pede-pf-complemento-de-relatorio",
+      "tag": "Justiça",
+      "titulo": "Gonet pede à PF complemento de relatórios sobre ministros e Master",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que os relatórios sobre a relação dos ministros da Corte com o ex-banqueiro Daniel Vorcaro sejam complementados pela Polícia Federal (PF).     \n\n Dono do antigo Banco Master,  ",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gonet-pede-pf-complemento-de-relatorios-sobre-ministros-e-master",
+      "data": "01/12/2026",
+      "hora": "16:14",
+      "ts": 1796152440000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-cobra-que-governos-punam-responsa",
+      "tag": "Justiça",
+      "titulo": "Dino cobra que governos punam responsáveis por incêndios florestais",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), cobrou nesta terça-feira (1º) da União e dos estados onde ficam a Amazônia e o Pantanal punições contra os responsáveis por incêndios florestais.    \n\n Entre as sanções administrativas cobradas por Dino estão desapropriações, ações de indeni",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-cobra-que-governos-punam-responsaveis-por-incendios-florestais",
+      "data": "01/12/2026",
+      "hora": "15:29",
+      "ts": 1796149740000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-publica-programacao-orcament",
+      "tag": "Economia",
+      "titulo": "Governo publica programação orçamentária, com liberação de R$ 3,43 bi",
+      "fonte": "Agência Brasil / Economia",
+      "resumo": "O governo federal publicou nesta segunda-feira (30), em edição especial do  Diário Oficial da União , o  Decreto 13.177 , que atualiza a  programação orçamentária e financeira de 2026  e operacionaliza as limitações e bloqueios de despesas.    \n\n O documento detalha a  liberação dos R$ 3,43 bilhões ",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-publica-programacao-orcamentaria-com-liberacao-de-r-343-bi",
+      "data": "01/12/2026",
+      "hora": "11:23",
+      "ts": 1796134980000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/primeira-turma-do-stf-mantem-passaport",
+      "tag": "STF",
+      "titulo": "Primeira Turma do STF mantém passaportes de Flávio cancelados",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu, por unanimidade, manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro.    \n\n Prevaleceu o voto do relator do caso, ministro Alexandre de M",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/primeira-turma-do-stf-mantem-passaportes-de-flavio-cancelados",
+      "data": "01/12/2026",
+      "hora": "10:05",
+      "ts": 1796130300000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-defende-responsabilidade-no-deb",
+      "tag": "Justiça",
+      "titulo": "Fachin defende responsabilidade no debate sobre salário de ministros",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou que qualquer discussão sobre o salário de ministros da Corte deve ser feito à luz da viabilidade dos cofres públicos do país.    \n\n “Está sobre a mesa essa discussão e também deve ser considerada diante das responsabilida",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-defende-responsabilidade-no-debate-sobre-salario-de-ministros",
       "data": "30/11/2026",
       "hora": "19:54",
-      "ts": 1796068494000,
+      "ts": 1796079240000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-c",
+      "tag": "Política",
+      "titulo": "Lula entrega títulos de domínio a 17 comunidades quilombolas",
+      "fonte": "Agência Brasil / Política",
+      "resumo": "O presidente Luiz Inácio Lula da Silva entregou, nesta segunda-feira (30), 26 títulos de domínio a 17 territórios quilombolas. O evento ocorreu no Palácio do Planalto e marcou a celebração ao Mês da Consciência Negra. O presidente também promulgou decretos de interesse social de territórios quilombo",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-comunidades-quilombolas",
+      "data": "30/11/2026",
+      "hora": "19:15",
+      "ts": 1796076900000,
       "favorito": false
     },
     {
@@ -155,56 +215,8 @@
       "hora": "09:20",
       "ts": 1796041200000,
       "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-p",
-      "tag": "Economia",
-      "titulo": "Empresas têm até esta segunda para pagar 1ª parcela do décimo terceiro",
-      "fonte": "Agência Brasil / Economia",
-      "resumo": "Empresas e órgãos públicos têm até esta segunda-feira (30) para pagar a primeira parcela do décimo terceiro salário de 2026 a 99,7 milhões de trabalhadores com direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação.   \n\n  Segundo o ",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/empresas-tem-ate-esta-segunda-para-pagar-1a-parcela-do-decimo-terceiro",
-      "data": "30/11/2026",
-      "hora": "07:47",
-      "ts": 1796035620000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-mantem-prisao-de-paulo-henrique",
-      "tag": "Justiça",
-      "titulo": "Fachin mantém prisão de Paulo Henrique Costa, ex-presidente do BRB",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu nesta sexta-feira (27) manter a prisão preventiva do ex-presidente do Banco Regional de Brasília (BRB) Paulo Henrique Costa.     \n\n Fachin negou um pedido de prisão domiciliar feito pela defesa de Costa. O ministro afirmo",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-mantem-prisao-de-paulo-henrique-costa-ex-presidente-do-brb",
-      "data": "27/11/2026",
-      "hora": "13:52",
-      "ts": 1795798320000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/apos-24-anos-politica-de-saude-de-povos-in",
-      "tag": "Saúde",
-      "titulo": "Após 24 anos, política de saúde de povos indígenas é atualizada",
-      "fonte": "Agência Brasil / Saúde",
-      "resumo": "O ministro da Saúde, Alexandre Padilha, assinou esta semana portaria que regulamenta a atualização da Política Nacional de Atenção à Saúde dos Povos Indígenas e  inclui, pela primeira vez, a proposta de ofertar atenção psicossocial aos povos originários .   \n\n Em nota, a pasta informou que, entre os",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/apos-24-anos-politica-de-saude-de-povos-indigenas-e-atualizada",
-      "data": "26/11/2026",
-      "hora": "10:32",
-      "ts": 1795699920000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/tupancireta-governo-envia-equipe-e-kits-em",
-      "tag": "Saúde",
-      "titulo": "Tupanciretã: governo envia equipe e kits emergenciais para atendimento",
-      "fonte": "Agência Brasil / Saúde",
-      "resumo": "O Ministério da Saúde enviou à cidade de  Tupanciretã , no Rio Grande do Sul, atingida por uma tempestade na última sexta-feira (20), dois kits emergenciais com medicamentos e insumos estratégicos para reforçar a assistência às vítimas.   \n\n Cada kit reúne medicamentos como antibióticos e analgésico",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/tupancireta-governo-envia-equipe-e-kits-emergenciais-para-atendimento",
-      "data": "25/11/2026",
-      "hora": "19:33",
-      "ts": 1795645980000,
-      "favorito": false
     }
   ],
-  "atualizado": "30/11/2026 às 21:55",
-  "total": 17
+  "atualizado": "02/12/2026 às 06:29",
+  "total": 18
 }
