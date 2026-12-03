@@ -1,6 +1,18 @@
 {
   "noticias": [
     {
+      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mud",
+      "tag": "Economia",
+      "titulo": "Previdência terá ajustes, mas sem mudança na idade mínima, diz Wolney",
+      "fonte": "Agência Brasil / Economia",
+      "resumo": "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que os serviços prestados pelo  Instituto Nacional do Seguro Social (INSS)  devem continuar passando por ajustes para melhoraria da eficiência do sistema. Ele lembrou, no entanto, que o presidente Luiz Inácio Lula da Si",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney",
+      "data": "02/12/2026",
+      "hora": "12:38",
+      "ts": 1796225880000,
+      "favorito": false
+    },
+    {
       "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semagluti",
       "tag": "Anvisa",
       "titulo": "Anvisa aprova primeira caneta de semaglutida sintética para emagrecer",
@@ -13,87 +25,111 @@
       "favorito": false
     },
     {
-      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode",
+      "id": "Conjur_https://conjur.com.br/2026-dez-03/avaliacao-quinquenal-dos-regimes-favorecidos-do-ibs-cbs-lacuna-regulamentar-na-",
+      "tag": "Conjur",
+      "titulo": "Avaliação quinquenal dos regimes favorecidos do IBS/CBS: da aferição da igualdade de gênero e étnico-racial",
+      "fonte": "Conjur",
+      "resumo": "A reforma tributária trouxe uma novidade que ainda recebeu pouca atenção. Pela primeira vez, a Constituição manda avaliar se um benefício tributário promove a igualdade entre homens e mulheres. A Emenda Constitucional nº 132/2023 submeteu os regimes diferenciados do IBS e da CBS a uma avaliação quin",
+      "link": "https://conjur.com.br/2026-dez-03/avaliacao-quinquenal-dos-regimes-favorecidos-do-ibs-cbs-lacuna-regulamentar-na-afericao-da-igualdade-de-genero-e-etnico-racial/",
+      "data": "03/12/2026",
+      "hora": "09:32",
+      "ts": 1796290324000,
+      "favorito": false
+    },
+    {
+      "id": "Conjur_https://conjur.com.br/2026-dez-03/iagora-nem-saimos-do-juridiques-e-ja-caimos-no-iales/",
+      "tag": "Conjur",
+      "titulo": "IAgora? Nem saímos do ‘juridiquês’ e já caímos no ‘ialês’",
+      "fonte": "Conjur",
+      "resumo": "Assim como os economistas gostariam de aposentar o economês, o mundo jurídico brasileiro tenta, há alguns anos, se livrar do juridiquês. É o nome que se dá ao gosto por palavras rebuscadas e latinismos, de difícil compreensão para quem não é do meio e, com frequência, para quem é. Qualquer profissio",
+      "link": "https://conjur.com.br/2026-dez-03/iagora-nem-saimos-do-juridiques-e-ja-caimos-no-iales/",
+      "data": "03/12/2026",
+      "hora": "09:03",
+      "ts": 1796288607000,
+      "favorito": false
+    },
+    {
+      "id": "Conjur_https://conjur.com.br/2026-dez-02/stf-na-vanguarda-da-liberdade-no-setor-portuario/",
+      "tag": "STF",
+      "titulo": "STF na vanguarda da liberdade no setor portuário",
+      "fonte": "Conjur",
+      "resumo": "A regulação do trabalho portuário no Brasil sempre se equilibrou em uma linha tênue entre a imperativa proteção social da categoria profissional e as exigências constitucionais de eficiência e livre iniciativa. No centro desse debate histórico reside o regime de contratação com vínculo empregatício ",
+      "link": "https://conjur.com.br/2026-dez-02/stf-na-vanguarda-da-liberdade-no-setor-portuario/",
+      "data": "03/12/2026",
+      "hora": "00:17",
+      "ts": 1796257049000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/novo-parecer-do-pl-das-big-techs-lim",
       "tag": "Política",
-      "titulo": "Interdição fraudulenta de idoso pode levar à perda de herança",
+      "titulo": "Novo parecer do PL das big techs limita alcance de fiscalização",
       "fonte": "Agência Brasil / Política",
-      "resumo": "A luta por uma velhice mais digna ganhou mais um capítulo esta semana, com a aprovação de um projeto de Lei (PL) que impede o recebimento de herança por quem tiver promovido, de forma fraudulenta, processo contra pessoa idosa, alegando sua incapacidade civil, a chamada curatela abusiva.    \n\n A prop",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode-levar-perda-de-heranca",
-      "data": "28/11/2026",
-      "hora": "08:07",
-      "ts": 1795864020000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamenta",
-      "tag": "STF",
-      "titulo": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
-      "fonte": "Agência Brasil / Política",
-      "resumo": "O ministro do  Supremo Tribunal Federal (STF)  Flávio Dino suspendeu a execução de emendas parlamentares apresentadas pelo senador  Flávio Bolsonaro (PL-RJ)  ao Projeto de Lei Orçamentária Anual (Ploa) de 2027. São 14 emendas, totalizando R$ 79,3 milhões.    \n\n \n “A fim de resguardar a higidez do de",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
-      "data": "27/11/2026",
-      "hora": "17:41",
-      "ts": 1795812060000,
-      "favorito": false
-    },
-    {
-      "id": "Conjur_https://conjur.com.br/2026-dez-01/pesquisa-do-cnj-vai-atualizar-perfil-sociodemografico-da-magistratura-brasileir",
-      "tag": "Conjur",
-      "titulo": "Pesquisa do CNJ vai atualizar perfil sociodemográfico da magistratura brasileira",
-      "fonte": "Conjur",
-      "resumo": "Até o dia 21 deste mês, juízas e juízes de todo o país podem participar da nova edição da pesquisa de perfil sociodemográfico lançada pelo Conselho Nacional de Justiça. O levantamento busca conhecer as características demográficas, sociais, acadêmicas e profissionais de quem exerce ou exerceu a magi",
-      "link": "https://conjur.com.br/2026-dez-01/pesquisa-do-cnj-vai-atualizar-perfil-sociodemografico-da-magistratura-brasileira/",
+      "resumo": "Uma nova versão do Projeto de Lei (PL) 4675/2025, conhecido como PL dos Mercados Digitais, foi apresentada nesta quarta-feira (2) pelo relator da matéria na Câmara dos Deputados, Aliel Machado (PV-PR).  O texto pode ser votado ainda essa semana,  como prometido pelo presidente da Casa, Hugo Motta  (",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/novo-parecer-do-pl-das-big-techs-limita-alcance-de-fiscalizacao",
       "data": "02/12/2026",
-      "hora": "00:45",
-      "ts": 1796172336000,
+      "hora": "21:12",
+      "ts": 1796256720000,
       "favorito": false
     },
     {
-      "id": "Conjur_https://conjur.com.br/2026-dez-01/stf-flexibiliza-contratacao-de-portuarios-para-adequacao-a-escala-5x2/",
+      "id": "Conjur_https://conjur.com.br/2026-dez-02/stf-valida-dispensa-de-alvara-ambiental-para-atividade-economica-de-baixo-risco",
       "tag": "STF",
-      "titulo": "STF flexibiliza contratação de portuários para adequação à escala 5×2",
+      "titulo": "STF valida dispensa de alvará ambiental para atividade econômica de baixo risco",
       "fonte": "Conjur",
-      "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal, autorizou os terminais portuários de uso privado e, excepcionalmente, os operadores dos portos organizados (de titularidade pública) a contratar, por prazo indeterminado, trabalhadores não registrados nos órgãos gestores de mão de obra (Og",
-      "link": "https://conjur.com.br/2026-dez-01/stf-flexibiliza-contratacao-de-portuarios-para-adequacao-a-escala-5x2/",
-      "data": "01/12/2026",
-      "hora": "23:51",
-      "ts": 1796169099000,
+      "resumo": "São constitucionais os dispositivos da Lei da Liberdade Econômica (Lei 13.874/2019) que dispensam alvarás e autorizações prévias para atividades de baixo risco e permitem a aprovação tácita de pedidos administrativos quando o poder público não se manifesta no prazo legal. Isso porque, na avaliação d",
+      "link": "https://conjur.com.br/2026-dez-02/stf-valida-dispensa-de-alvara-ambiental-para-atividade-economica-de-baixo-risco/",
+      "data": "02/12/2026",
+      "hora": "23:45",
+      "ts": 1796255154000,
       "favorito": false
     },
     {
-      "id": "Conjur_https://conjur.com.br/2026-dez-01/emenda-constitucional-no-141-o-divisor-matematicamente-correto/",
-      "tag": "Conjur",
-      "titulo": "Emenda Constitucional nº 141: o divisor matematicamente correto",
-      "fonte": "Conjur",
-      "resumo": "A partir de 16 de dezembro de 2026, quando se tornam exigíveis os dois repousos semanais remunerados instituídos pela Emenda Constitucional nº 141/2026, o valor-hora do mensalista, base da hora extraordinária e de outras parcelas, terá de ser calculado com novo divisor. O artigo 5º do Decreto nº 13.",
-      "link": "https://conjur.com.br/2026-dez-01/emenda-constitucional-no-141-o-divisor-matematicamente-correto/",
-      "data": "01/12/2026",
-      "hora": "23:19",
-      "ts": 1796167194000,
-      "favorito": false
-    },
-    {
-      "id": "Conjur_https://conjur.com.br/2026-dez-01/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-culposa/",
+      "id": "Conjur_https://conjur.com.br/2026-dez-02/devolucao-automatica-de-recursos-e-esvaziamento-dos-honorarios-recursais-no-stf",
       "tag": "STF",
-      "titulo": "STF mantém obrigação de reparação integral por ato culposo de improbidade",
+      "titulo": "Devolução automática de recursos e esvaziamento dos honorários recursais no STF",
       "fonte": "Conjur",
-      "resumo": "Por maioria de votos, o Plenário do Supremo Tribunal Federal decidiu que a declaração de inconstitucionalidade da improbidade administrativa por ato culposo não extingue a obrigação do responsável de reparar integralmente o dano causado aos cofres públicos. A decisão foi tomada no julgamento de emba",
-      "link": "https://conjur.com.br/2026-dez-01/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-culposa/",
-      "data": "01/12/2026",
-      "hora": "21:44",
-      "ts": 1796161473000,
+      "resumo": "Imagine a seguinte situação: no primeiro juízo de admissibilidade, o tribunal de origem nega seguimento ao recurso extraordinário com fundamento na aplicação de um tema da repercussão geral. O recorrente interpõe, equivocadamente, agravo em recurso extraordinário (ARE) [1]. Como esse agravo não está",
+      "link": "https://conjur.com.br/2026-dez-02/devolucao-automatica-de-recursos-e-esvaziamento-dos-honorarios-recursais-no-stf/",
+      "data": "02/12/2026",
+      "hora": "23:18",
+      "ts": 1796253485000,
       "favorito": false
     },
     {
-      "id": "Conjur_https://conjur.com.br/2026-dez-01/ministerio-da-educacao-inclui-lei-de-cotas-em-vagas-remanescentes/",
-      "tag": "Conjur",
-      "titulo": "Lei de Cotas passa a valer para vagas remanescentes em instituições federais",
-      "fonte": "Conjur",
-      "resumo": "O Ministério da Educação (MEC), por meio da Portaria 796, de 6 de novembro, determinou que a Lei de Cotas (Lei 12.711/2012) seja aplicada nos processos seletivos de vagas remanescentes em instituições federais de ensino. A norma altera a regulamentação da política de reserva de vagas e modifica a de",
-      "link": "https://conjur.com.br/2026-dez-01/ministerio-da-educacao-inclui-lei-de-cotas-em-vagas-remanescentes/",
-      "data": "01/12/2026",
-      "hora": "20:52",
-      "ts": 1796158338000,
+      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-emp",
+      "tag": "Política",
+      "titulo": "Lula envia ao Congresso PL sobre empresas ligadas a facções criminosas",
+      "fonte": "Agência Brasil / Política",
+      "resumo": "O presidente Luiz Inácio Lula da Silva assinou, nesta quarta-feira (2) a mensagem ao Congresso Nacional encaminhando o projeto de Lei (PL) que institui o Processo Administrativo Antifacção no Serviço Público.    \n\n A proposta que será analisada pelo Congresso visa evitar qualquer relação entre a adm",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-faccoes-criminosas",
+      "data": "02/12/2026",
+      "hora": "17:10",
+      "ts": 1796242200000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wolney-queiroz-diz-que-governo-alert",
+      "tag": "Economia",
+      "titulo": "Wolney Queiroz diz que governo alertou fundos sobre Banco Master",
+      "fonte": "Agência Brasil / Economia",
+      "resumo": "O ministro da Previdência Social, Wolney Queiroz, afirmou nesta quarta-feira (2) que o governo federal alertou gestores de regimes próprios de previdência de estados e municípios sobre os riscos de investimentos no Banco Master. Segundo ele, a maior parte dos fundos seguiu a orientação.    \n\n Em ent",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wolney-queiroz-diz-que-governo-alertou-fundos-sobre-banco-master",
+      "data": "02/12/2026",
+      "hora": "13:09",
+      "ts": 1796227740000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-faz-evento-para-reunir-demandas-de",
+      "tag": "STF",
+      "titulo": "STF faz evento para reunir demandas de pessoas com deficiência",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "O Supremo Tribunal Federal (STF) promove um evento, nesta quinta-feira (3), Dia da Pessoa com Deficiência, e também na sexta (4), a fim reunir demandas, experiências e sugestões para acessibilidade, inclusão e efetivação de direitos. A iniciativa é batizada de “STF Escuta”.   \n\n  A programação, que ",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-faz-evento-para-reunir-demandas-de-pessoas-com-deficiencia",
+      "data": "02/12/2026",
+      "hora": "07:28",
+      "ts": 1796207280000,
       "favorito": false
     },
     {
@@ -118,18 +154,6 @@
       "data": "01/12/2026",
       "hora": "15:29",
       "ts": 1796149740000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-publica-programacao-orcament",
-      "tag": "Economia",
-      "titulo": "Governo publica programação orçamentária, com liberação de R$ 3,43 bi",
-      "fonte": "Agência Brasil / Economia",
-      "resumo": "O governo federal publicou nesta segunda-feira (30), em edição especial do  Diário Oficial da União , o  Decreto 13.177 , que atualiza a  programação orçamentária e financeira de 2026  e operacionaliza as limitações e bloqueios de despesas.    \n\n O documento detalha a  liberação dos R$ 3,43 bilhões ",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-publica-programacao-orcamentaria-com-liberacao-de-r-343-bi",
-      "data": "01/12/2026",
-      "hora": "11:23",
-      "ts": 1796134980000,
       "favorito": false
     },
     {
@@ -169,18 +193,6 @@
       "favorito": false
     },
     {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-pa",
-      "tag": "Justiça",
-      "titulo": "Dino segue Moraes e vota por manter passaportes de Flávio suspensos",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O ministro Flavio Dino, do Supremo Tribunal Federal (STF), votou nesta segunda-feira (30) por manter a decisão que determinou o cancelamento dos passaportes do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na corrida presidencial de outubro.    \n\n  Dino seguiu integralmente o voto do  relato",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos",
-      "data": "30/11/2026",
-      "hora": "16:25",
-      "ts": 1796066700000,
-      "favorito": false
-    },
-    {
       "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-po",
       "tag": "Política",
       "titulo": "Governo cria grupo para coordenar posse presidencial de 2027",
@@ -191,32 +203,8 @@
       "hora": "15:30",
       "ts": 1796063400000,
       "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforc",
-      "tag": "Justiça",
-      "titulo": "Dino dá cinco dias para governo reforçar combate a queimadas no Pará",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de cinco dias para que o governo federal reforce sua atuação direta contra as queimadas nos estados do Pará e Maranhão, incluindo a mobilização de efetivos da Força Nacional e das Forças Armadas.   \n\n  Dino destacou dados do Instit",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para",
-      "data": "30/11/2026",
-      "hora": "13:27",
-      "ts": 1796056020000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/morre-eunicio-oliveira-deputado-fede",
-      "tag": "Política",
-      "titulo": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado",
-      "fonte": "Agência Brasil / Política",
-      "resumo": "O deputado federal Eunício Oliveira (MDB-CE) morreu nesse domingo (29), em Brasília, aos 74 anos. Segundo a assessoria do parlamentar, ao longo dos últimos meses ele enfrentou um longo tratamento contra leucemia e mielodisplasia (grupo de doenças que afeta a medula óssea).  O velório foi agendado pa",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/morre-eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado",
-      "data": "30/11/2026",
-      "hora": "09:20",
-      "ts": 1796041200000,
-      "favorito": false
     }
   ],
-  "atualizado": "02/12/2026 às 06:29",
-  "total": 18
+  "atualizado": "03/12/2026 às 10:56",
+  "total": 17
 }
