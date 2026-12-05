@@ -1,27 +1,75 @@
 {
   "noticias": [
     {
-      "id": "Conjur_https://conjur.com.br/2026-dez-04/concessionaria-que-faz-obra-nao-deve-ser-tributada-como-construtora/",
-      "tag": "STJ",
-      "titulo": "Concessionária que faz obra não deve ser tributada como construtora, decide STJ",
+      "id": "Conjur_https://conjur.com.br/2026-dez-05/como-a-ia-ajudou-a-mapear-as-reformas-previdenciarias-pelo-mundo/",
+      "tag": "Conjur",
+      "titulo": "Como a IA ajudou a mapear as reformas previdenciárias pelo mundo",
       "fonte": "Conjur",
-      "resumo": "O que define a alíquota cobrada no Imposto de Renda Pessoa Jurídica (IRPJ) e Contribuição Social sobre o Lucro Líquido (CSLL) é a natureza da concessão. Assim, concessionárias que precisam fazer obras para prestar o serviço não devem ser tributadas como construtoras. A conclusão é da 1ª Seção do Sup",
-      "link": "https://conjur.com.br/2026-dez-04/concessionaria-que-faz-obra-nao-deve-ser-tributada-como-construtora/",
-      "data": "04/12/2026",
-      "hora": "15:40",
-      "ts": 1796398818000,
+      "resumo": "Garantir que as pessoas consigam se aposentar com dignidade sem desequilibrar as contas do país não é um problema do futuro, mas sim um objetivo econômico capaz de gerar efeitos sobre os cidadãos e a gestão pública durante décadas. Em trabalho publicado em outubro de 2026 pelo Fundo Monetário Intern",
+      "link": "https://conjur.com.br/2026-dez-05/como-a-ia-ajudou-a-mapear-as-reformas-previdenciarias-pelo-mundo/",
+      "data": "05/12/2026",
+      "hora": "12:18",
+      "ts": 1796473133000,
       "favorito": false
     },
     {
-      "id": "Conjur_https://conjur.com.br/2026-dez-04/stj-avalia-hc-coletivo-para-garantir-a-imigrantes-pedido-de-refugio/",
-      "tag": "STJ",
-      "titulo": "STJ julga Habeas Corpus coletivo contra restrição a pedidos de refúgio de imigrantes",
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/seguindo-relator-nunes-marques-vota-fa",
+      "tag": "Legislação",
+      "titulo": "Seguindo relator, Nunes Marques vota a favor da Lei da Dosimetria",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "O ministro do Supremo Tribunal Federal (STF) Kassio Nunes Marques votou, neste sábado (5), votou a favor da Lei da Dosimetria.     \n\n Seguindo o relator, ministro Alexandre de Moraes, Nunes Marques considerou a improcedência das quatro ações diretas de inconstitucionalidade (ADIs 7966, 7967, 7968 e ",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/seguindo-relator-nunes-marques-vota-favor-da-lei-da-dosimetria",
+      "data": "05/12/2026",
+      "hora": "12:17",
+      "ts": 1796483820000,
+      "favorito": false
+    },
+    {
+      "id": "Conjur_https://conjur.com.br/2026-dez-05/stf-declara-inconstitucional-exigencia-de-identificacao-para-acesso-a-dados-dos",
+      "tag": "STF",
+      "titulo": "STF declara inconstitucional exigência de identificação para acesso a dados dos MPs",
       "fonte": "Conjur",
-      "resumo": "A 2ª Turma do Superior Tribunal de Justiça vai julgar um pedido de Habeas Corpus coletivo que busca assegurar a imigrantes ilegais a possibilidade de solicitar refúgio e asilo político ao governo brasileiro ao desembarcar no Aeroporto Internacional de Guarulhos. O pedido foi feito pela Defensoria Pú",
-      "link": "https://conjur.com.br/2026-dez-04/stj-avalia-hc-coletivo-para-garantir-a-imigrantes-pedido-de-refugio/",
+      "resumo": "O Supremo Tribunal Federal declarou, por unanimidade, a inconstitucionalidade da norma que exigia identificação dos cidadãos para acessar informações sobre a remuneração de membros e servidores do Ministério Público. O julgamento terminou nesta sexta-feira (4/12). A identificação está prevista na Re",
+      "link": "https://conjur.com.br/2026-dez-05/stf-declara-inconstitucional-exigencia-de-identificacao-para-acesso-a-dados-dos-mps/",
+      "data": "05/12/2026",
+      "hora": "14:42",
+      "ts": 1796481741000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/resolucao-preve-etapas-para-criar-pl",
+      "tag": "Resolução",
+      "titulo": "Resolução prevê etapas para criar Plano Nacional de Minerais Críticos",
+      "fonte": "Agência Brasil / Política",
+      "resumo": "O governo federal publicou nesta sexta-feira (4) no Diário Oficial da União (DOU) as  três primeiras resoluções  do Conselho Nacional para a Industrialização de Minerais Críticos e Estratégicos (CIMCE), responsável por coordenar a implementação da Política Nacional de Minerais Críticos e Estratégico",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/resolucao-preve-etapas-para-criar-plano-nacional-de-minerais-criticos",
       "data": "04/12/2026",
-      "hora": "17:13",
-      "ts": 1796404394000,
+      "hora": "17:17",
+      "ts": 1796415420000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria",
+      "tag": "STF",
+      "titulo": "Moraes vota a favor da Lei da Dosimetria e placar está 4 a 0 no STF",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes votou, nesta sexta-feira (4), a favor da Lei da Dosimetria.  Ele julgou “improcedentes” as quatros ações diretas de inconstitucionalidade (ADIs) que questionam a norma que reduz a pena para condenados por crimes contra a democracia.   ",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-vota-favor-da-lei-da-dosimetria-e-placar-esta-4-0-no-stf",
+      "data": "04/12/2026",
+      "hora": "16:14",
+      "ts": 1796411640000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-re",
+      "tag": "Economia",
+      "titulo": "Fim da escala 6x1: governo publica regras para jornadas especiais",
+      "fonte": "Agência Brasil / Economia",
+      "resumo": "Portaria do Ministério do Trabalho e Emprego publicada nesta quinta-feira (3) no   Diário Oficial da União   estabelece regras para atividades consideradas regimes especiais após a promulgação da  emenda à Constituição  que acabou com a  escala 6x1  e instituiu dois dias de folga semanais remunerado",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
+      "data": "04/12/2026",
+      "hora": "15:50",
+      "ts": 1796410200000,
       "favorito": false
     },
     {
@@ -34,18 +82,6 @@
       "data": "04/12/2026",
       "hora": "11:20",
       "ts": 1796394000000,
-      "favorito": false
-    },
-    {
-      "id": "Conjur_https://conjur.com.br/2026-dez-04/transacao-fiscal-nao-desobriga-banco-fiador-da-divida-diz-relator-no-stj/",
-      "tag": "STJ",
-      "titulo": "Transação fiscal não desobriga banco fiador da dívida, diz relator no STJ",
-      "fonte": "Conjur",
-      "resumo": "A transação fiscal feita entre uma empresa devedora e o ente público credor, no âmbito de uma recuperação judicial, não desobriga o banco que emitiu a carta de fiança para garantia da dívida. Essa foi a posição apresentada pelo ministro Sérgio Kukina, relator de um recurso especial que teve julgamen",
-      "link": "https://conjur.com.br/2026-dez-04/transacao-fiscal-nao-desobriga-banco-fiador-da-divida-diz-relator-no-stj/",
-      "data": "04/12/2026",
-      "hora": "14:00",
-      "ts": 1796392803000,
       "favorito": false
     },
     {
@@ -71,68 +107,8 @@
       "hora": "16:02",
       "ts": 1796324520000,
       "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-arquiva-inquerito-contra-bolsonaro",
-      "tag": "STF",
-      "titulo": "STF arquiva inquérito contra Bolsonaro sobre desinformação na pandemia",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, arquivou nesta quinta-feira (3) o inquérito em que o ex-presidente Jair Bolsonaro era investigado por suposta disseminação de desinformação a respeito do uso de máscaras e da vacinação durante a pandemia de covid-19.     \n\n Em um",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-arquiva-inquerito-contra-bolsonaro-sobre-desinformacao-na-pandemia",
-      "data": "03/12/2026",
-      "hora": "11:58",
-      "ts": 1796309880000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Economia_https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-i",
-      "tag": "Economia",
-      "titulo": "Entenda novo programa de incentivo à indústria química sustentável",
-      "fonte": "Agência Brasil / Economia",
-      "resumo": "O Programa Especial de Sustentabilidade da Indústria Química (Presiq) estabelecerá em todo o país regras para que empresas do setor possam acessar créditos financeiros vinculados a compromissos de  sustentabilidade , inovação, manutenção de empregos e investimentos produtivos.    \n\n Decreto publicad",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel",
-      "data": "03/12/2026",
-      "hora": "09:52",
-      "ts": 1796302320000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/novo-parecer-do-pl-das-big-techs-lim",
-      "tag": "Política",
-      "titulo": "Novo parecer do PL das big techs limita alcance de fiscalização",
-      "fonte": "Agência Brasil / Política",
-      "resumo": "Uma nova versão do Projeto de Lei (PL) 4675/2025, conhecido como PL dos Mercados Digitais, foi apresentada nesta quarta-feira (2) pelo relator da matéria na Câmara dos Deputados, Aliel Machado (PV-PR).  O texto pode ser votado ainda essa semana,  como prometido pelo presidente da Casa, Hugo Motta  (",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/novo-parecer-do-pl-das-big-techs-limita-alcance-de-fiscalizacao",
-      "data": "02/12/2026",
-      "hora": "21:12",
-      "ts": 1796256720000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-emp",
-      "tag": "Política",
-      "titulo": "Lula envia ao Congresso PL sobre empresas ligadas a facções criminosas",
-      "fonte": "Agência Brasil / Política",
-      "resumo": "O presidente Luiz Inácio Lula da Silva assinou, nesta quarta-feira (2) a mensagem ao Congresso Nacional encaminhando o projeto de Lei (PL) que institui o Processo Administrativo Antifacção no Serviço Público.    \n\n A proposta que será analisada pelo Congresso visa evitar qualquer relação entre a adm",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-faccoes-criminosas",
-      "data": "02/12/2026",
-      "hora": "17:10",
-      "ts": 1796242200000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-faz-evento-para-reunir-demandas-de",
-      "tag": "STF",
-      "titulo": "STF faz evento para reunir demandas de pessoas com deficiência",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O Supremo Tribunal Federal (STF) promove um evento, nesta quinta-feira (3), Dia da Pessoa com Deficiência, e também na sexta (4), a fim reunir demandas, experiências e sugestões para acessibilidade, inclusão e efetivação de direitos. A iniciativa é batizada de “STF Escuta”.   \n\n  A programação, que ",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-faz-evento-para-reunir-demandas-de-pessoas-com-deficiencia",
-      "data": "02/12/2026",
-      "hora": "07:28",
-      "ts": 1796207280000,
-      "favorito": false
     }
   ],
-  "atualizado": "04/12/2026 às 17:41",
-  "total": 11
+  "atualizado": "05/12/2026 às 17:43",
+  "total": 9
 }
