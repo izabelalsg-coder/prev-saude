@@ -1,15 +1,51 @@
 {
   "noticias": [
     {
-      "id": "Conjur_https://conjur.com.br/2026-dez-05/como-a-ia-ajudou-a-mapear-as-reformas-previdenciarias-pelo-mundo/",
-      "tag": "Conjur",
-      "titulo": "Como a IA ajudou a mapear as reformas previdenciárias pelo mundo",
+      "id": "Conjur_https://conjur.com.br/2026-dez-06/stf-forma-maioria-para-declarar-constitucional-a-lei-da-dosimetria/",
+      "tag": "STF",
+      "titulo": "STF forma maioria para declarar constitucional a Lei da Dosimetria",
       "fonte": "Conjur",
-      "resumo": "Garantir que as pessoas consigam se aposentar com dignidade sem desequilibrar as contas do país não é um problema do futuro, mas sim um objetivo econômico capaz de gerar efeitos sobre os cidadãos e a gestão pública durante décadas. Em trabalho publicado em outubro de 2026 pelo Fundo Monetário Intern",
-      "link": "https://conjur.com.br/2026-dez-05/como-a-ia-ajudou-a-mapear-as-reformas-previdenciarias-pelo-mundo/",
+      "resumo": "O Supremo Tribunal Federal formou maioria neste domingo (6/12) para declarar constitucional a Lei 15.402/2026, conhecida como Lei da Dosimetria, que trouxe regras mais brandas para crimes contra a democracia. A maioria dos ministros entendeu que o Congresso tem liberdade para definir regras sobre pr",
+      "link": "https://conjur.com.br/2026-dez-06/stf-forma-maioria-para-declarar-constitucional-a-lei-da-dosimetria/",
+      "data": "06/12/2026",
+      "hora": "13:59",
+      "ts": 1796565554000,
+      "favorito": false
+    },
+    {
+      "id": "Conjur_https://conjur.com.br/2026-dez-06/stj-debate-alcance-do-fim-especial-de-agir-exigido-para-punir-improbidade/",
+      "tag": "STJ",
+      "titulo": "STJ debate alcance do fim especial de agir exigido para punir improbidade",
+      "fonte": "Conjur",
+      "resumo": "A 1ª Seção do Superior Tribunal de Justiça registrou divergência no caso que vai definir o alcance das alterações promovidas pela nova Lei de Improbidade Administrativa (Lei 14.230/2021) para fins de tipificação desse ilícito civil. O debate foi travado na última quinta-feira (3/12), no julgamento d",
+      "link": "https://conjur.com.br/2026-dez-06/stj-debate-alcance-do-fim-especial-de-agir-exigido-para-punir-improbidade/",
+      "data": "06/12/2026",
+      "hora": "12:50",
+      "ts": 1796561442000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-p",
+      "tag": "Política",
+      "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+      "fonte": "Agência Brasil / Política",
+      "resumo": "O presidente Luiz Inácio Lula da Silva passou por dois procedimentos médicos neste sábado (5), em São Paulo: a retirada de uma lesão basocelular no braço direito e uma blefaroplastia bilateral inferior (cirurgia plástica nas pálpebras inferiores).    \n\n De acordo com boletim médico divulgado pelo Ho",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
       "data": "05/12/2026",
-      "hora": "12:18",
-      "ts": 1796473133000,
+      "hora": "19:05",
+      "ts": 1796508300000,
+      "favorito": false
+    },
+    {
+      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-",
+      "tag": "Justiça",
+      "titulo": "Moraes pede vista em julgamento sobre escolas cívico-militares em SP",
+      "fonte": "Agência Brasil / Justiça",
+      "resumo": "O julgamento da Ação Direta de Inconstitucionalidade 7662, que questiona no Supremo Tribunal Federal (STF) a Lei  1.398/2024 , de criação do Programa Escola-Cívico Militar no estado de São Paulo, foi suspenso após o pedido de vista do ministro Alexandre de Moraes, neste sábado (5).    \n\n O processo ",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
+      "data": "05/12/2026",
+      "hora": "15:27",
+      "ts": 1796495220000,
       "favorito": false
     },
     {
@@ -22,18 +58,6 @@
       "data": "05/12/2026",
       "hora": "12:17",
       "ts": 1796483820000,
-      "favorito": false
-    },
-    {
-      "id": "Conjur_https://conjur.com.br/2026-dez-05/stf-declara-inconstitucional-exigencia-de-identificacao-para-acesso-a-dados-dos",
-      "tag": "STF",
-      "titulo": "STF declara inconstitucional exigência de identificação para acesso a dados dos MPs",
-      "fonte": "Conjur",
-      "resumo": "O Supremo Tribunal Federal declarou, por unanimidade, a inconstitucionalidade da norma que exigia identificação dos cidadãos para acessar informações sobre a remuneração de membros e servidores do Ministério Público. O julgamento terminou nesta sexta-feira (4/12). A identificação está prevista na Re",
-      "link": "https://conjur.com.br/2026-dez-05/stf-declara-inconstitucional-exigencia-de-identificacao-para-acesso-a-dados-dos-mps/",
-      "data": "05/12/2026",
-      "hora": "14:42",
-      "ts": 1796481741000,
       "favorito": false
     },
     {
@@ -83,32 +107,8 @@
       "hora": "11:20",
       "ts": 1796394000000,
       "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-c",
-      "tag": "Política",
-      "titulo": "Câmara aprova projeto para regular concorrência em mercados digitais",
-      "fonte": "Agência Brasil / Política",
-      "resumo": "A Câmara dos Deputados aprovou, nesta quinta-feira (3), o projeto de lei (PL) que cria regras para concorrência em mercados digitais, setor amplamente controlado pelas chamadas big techs no Brasil . Foram 311 votos favoráveis, 160 contrários e duas abstenções. Agora, o texto vai passar por análise d",
-      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-para-regular-concorrencia-em-mercados-digitais",
-      "data": "03/12/2026",
-      "hora": "18:09",
-      "ts": 1796332140000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Justiça_https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-manda-pf-complementar-relatorio",
-      "tag": "Justiça",
-      "titulo": "Fachin manda PF complementar relatórios sobre ministros e Master",
-      "fonte": "Agência Brasil / Justiça",
-      "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, mandou a Polícia Federal complementar quatro relatórios que tratam de ligações entre ministros da Corte e o ex-banqueiro Daniel Vorcaro, dono do antigo Banco Master.     \n\n \n “A complementação deverá esclarecer o contexto, o alca",
-      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-manda-pf-complementar-relatorios-sobre-ministros-e-master",
-      "data": "03/12/2026",
-      "hora": "16:02",
-      "ts": 1796324520000,
-      "favorito": false
     }
   ],
-  "atualizado": "05/12/2026 às 17:43",
+  "atualizado": "06/12/2026 às 17:37",
   "total": 9
 }
