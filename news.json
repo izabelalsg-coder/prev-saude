@@ -1,18 +1,6 @@
 {
   "noticias": [
     {
-      "id": "Conjur_https://conjur.com.br/2026-dez-09/stf-vai-decidir-calculo-da-aposentadoria-de-pessoas-com-deficiencia/",
-      "tag": "STF",
-      "titulo": "STF vai decidir cálculo da aposentadoria de pessoas com deficiência",
-      "fonte": "Conjur",
-      "resumo": "O Supremo Tribunal Federal vai definir qual regra deve ser aplicada para calcular o valor da aposentadoria das pessoas com deficiência após a Reforma da Previdência de 2019 (Emenda Constitucional 103/2019). Por unanimidade, o Plenário Virtual reconheceu repercussão geral da matéria, Tema 1.497, e a ",
-      "link": "https://conjur.com.br/2026-dez-09/stf-vai-decidir-calculo-da-aposentadoria-de-pessoas-com-deficiencia/",
-      "data": "09/12/2026",
-      "hora": "19:45",
-      "ts": 1796845538000,
-      "favorito": false
-    },
-    {
       "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-Radio-Decidendi-debate-precedente-so",
       "tag": "STJ",
       "titulo": "Rádio Decidendi debate precedente sobre revisão de benefícios por incapacidade concedidos pela Justiça",
@@ -31,21 +19,9 @@
       "fonte": "STJ",
       "resumo": "STJ e CNJ ampliam acesso à Justiça Federal em ações previdenciárias",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-STJ-e-CNJ-ampliam-acesso-a-Justica-Federal-em-acoes-previdenciarias.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decis",
-      "tag": "Saúde",
-      "titulo": "Ferramenta com IA ajuda na tomada de decisão sobre câncer de mama",
-      "fonte": "Agência Brasil / Saúde",
-      "resumo": "Uma ferramenta de inteligência artificial desenvolvida a partir da análise de dados de pacientes de câncer de mama brasileiras promete ser mais um recurso para auxiliar no entendimento sobre os benefícios da quimioterapia pós-cirúrgica em mulheres no estágio inicial do tipo mais comum da doença.    ",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama",
-      "data": "08/12/2026",
-      "hora": "13:52",
-      "ts": 1796748720000,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -67,9 +43,9 @@
       "fonte": "STJ",
       "resumo": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-Noticias-aborda-efeitos-de-decisao-do-STF-sobre-separacao-obrigatoria-de-bens-para-maiores-de-70-anos.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -82,18 +58,6 @@
       "data": "09/12/2026",
       "hora": "16:36",
       "ts": 1796844960000,
-      "favorito": false
-    },
-    {
-      "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-de-gerencia-de-fisca",
-      "tag": "Anvisa",
-      "titulo": "Anvisa afasta diretor de gerência de fiscalização após denúncias",
-      "fonte": "Agência Brasil / Saúde",
-      "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) afastou o diretor Daniel Meirelles Fernandes Pereira da Gerência-Geral de Inspeção e Fiscalização Sanitária. Ele é alvo de investigação da Polícia Federal (PF) sobre um esquema de favorecimento a empresas no mercado de insumos para medicamentos ago",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-de-gerencia-de-fiscalizacao-apos-denuncias-de-favorecimento-empresas",
-      "data": "07/12/2026",
-      "hora": "15:32",
-      "ts": 1796668320000,
       "favorito": false
     },
     {
@@ -181,15 +145,39 @@
       "favorito": false
     },
     {
-      "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-STJ-sedia-lancamento-do-livro-do-min",
-      "tag": "STF",
-      "titulo": "STJ sedia lançamento do livro do ministro Og Fernandes sobre a história do STF nesta terça (10)",
+      "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Novos-servidores-do-STJ-sao-recebido",
+      "tag": "STJ",
+      "titulo": "Novos servidores do STJ são recebidos em cerimônia de boas-vindas",
       "fonte": "STJ",
-      "resumo": "STJ sedia lançamento do livro do ministro Og Fernandes sobre a história do STF nesta terça (10)",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09112026-STJ-sedia-lancamento-do-livro-do-ministro-Og-Fernandes-sobre-a-historia-do-STF-nesta-terca--10-.aspx",
-      "data": "10/11/2026",
-      "hora": "08:00",
-      "ts": 1794297600000,
+      "resumo": "Novos servidores do STJ são recebidos em cerimônia de boas-vindas",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Novos-servidores-do-STJ-sao-recebidos-em-cerimonia-de-boas-vindas.aspx",
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
+      "favorito": false
+    },
+    {
+      "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-promove-debate-internacional-sob",
+      "tag": "STJ",
+      "titulo": "STJ promove debate internacional sobre crédito público e crise empresarial",
+      "fonte": "STJ",
+      "resumo": "STJ promove debate internacional sobre crédito público e crise empresarial",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-promove-debate-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
+      "favorito": false
+    },
+    {
+      "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-realiza-seminario-internacional-",
+      "tag": "STJ",
+      "titulo": "STJ realiza seminário internacional sobre crédito público e crise empresarial",
+      "fonte": "STJ",
+      "resumo": "STJ realiza seminário internacional sobre crédito público e crise empresarial",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-realiza-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -199,9 +187,9 @@
       "fonte": "STJ",
       "resumo": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-STJ-sedia-encontro-internacional-pela-protecao-de-criancas-e-adolescentes-no-ambiente-digital.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -211,9 +199,9 @@
       "fonte": "STJ",
       "resumo": "STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -223,9 +211,9 @@
       "fonte": "STJ",
       "resumo": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/07122026-STJ-sedia-encontro-internacional-sobre-protecao-de-criancas-e-adolescentes-no-ambiente-digital-promovido-por-PF.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -235,9 +223,9 @@
       "fonte": "STJ",
       "resumo": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06122026-Messod-Azulay-Neto-e-Paulo-Sergio-Domingues-completam-quatro-anos-no-STJ.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -247,9 +235,9 @@
       "fonte": "STJ",
       "resumo": "Documentário inspirado em julgamento do STJ alerta sobre os perigos do excesso de peso no trânsito",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Documentario-inspirado-em-julgamento-do-STJ-alerta-sobre-os-perigos-do-excesso-de-peso-no-transito.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -259,9 +247,9 @@
       "fonte": "STJ",
       "resumo": "Novas playlists do STJ no YouTube acompanham precedentes sob o regime da relevância",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Novas-playlists-do-STJ-no-YouTube-acompanham-precedentes-sob-o-regime-da-relevancia.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -271,9 +259,9 @@
       "fonte": "STJ",
       "resumo": "STJ está com inscrições abertas para o seminário internacional sobre crédito público e crise empresarial",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-STJ-esta-com-inscricoes-abertas-para-o-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -283,9 +271,9 @@
       "fonte": "STJ",
       "resumo": "Reportagem especial mostra como o STJ aplica a lei de proteção à propriedade industrial",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Reportagem-especial-mostra-como-o-STJ-aplica-a-lei-de-protecao-a-propriedade-industrial.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     },
     {
@@ -295,12 +283,24 @@
       "fonte": "STJ",
       "resumo": "Segunda Seção voltará a discutir a questão sob o rito dos recursos repetitivos. Diferentemente do julgamento anterior, a tese que vier a ser firmada pelo colegiado terá efeito vinculante e deverá ser observada por juízes e tribunais de todo o país.",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Airbnb-volta-a-pauta-do-STJ-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios.aspx",
-      "data": "09/12/2026",
-      "hora": "23:51",
-      "ts": 1796860294643,
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
+      "favorito": false
+    },
+    {
+      "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-STJ-celebra-o-Dia-Internacional-da-P",
+      "tag": "STJ",
+      "titulo": "STJ celebra o Dia Internacional da Pessoa com Deficiência com avanços em acessibilidade e inclusão",
+      "fonte": "STJ",
+      "resumo": "STJ celebra o Dia Internacional da Pessoa com Deficiência com avanços em acessibilidade e inclusão",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/03122026-STJ-celebra-o-Dia-Internacional-da-Pessoa-com-Deficiencia-com-avancos-em-acessibilidade-e-inclusao.aspx",
+      "data": "11/12/2026",
+      "hora": "02:17",
+      "ts": 1796955437786,
       "favorito": false
     }
   ],
-  "atualizado": "09/12/2026 às 23:51",
+  "atualizado": "11/12/2026 às 02:17",
   "total": 25
 }
