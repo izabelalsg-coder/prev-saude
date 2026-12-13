@@ -1,39 +1,27 @@
 {
   "noticias": [
     {
-      "id": "Conjur_https://conjur.com.br/2026-dez-11/trf-3-confirma-especialidade-do-trabalho-de-coletor-de-lixo/",
-      "tag": "Conjur",
-      "titulo": "TRF-3 confirma especialidade do trabalho de coletor de lixo para aposentadoria",
-      "fonte": "Conjur",
-      "resumo": "A 7ª Turma do Tribunal Regional Federal da 3ª Região confirmou a especialidade do trabalho de coletor de lixo e determinou ao Instituto Nacional do Seguro Social (INSS) a concessão de aposentadoria por tempo de contribuição a um segurado. O segurado acionou o Judiciário requerendo o reconhecimento d",
-      "link": "https://conjur.com.br/2026-dez-11/trf-3-confirma-especialidade-do-trabalho-de-coletor-de-lixo/",
-      "data": "12/12/2026",
-      "hora": "00:45",
-      "ts": 1797036301000,
-      "favorito": false
-    },
-    {
-      "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-Radio-Decidendi-debate-precedente-so",
-      "tag": "STJ",
-      "titulo": "Rádio Decidendi debate precedente sobre revisão de benefícios por incapacidade concedidos pela Justiça",
-      "fonte": "STJ",
-      "resumo": "Rádio Decidendi debate precedente sobre revisão de benefícios por incapacidade concedidos pela Justiça",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-Radio-Decidendi-debate-precedente-sobre-revisao-de-beneficios-por-incapacidade-concedidos-pela-Justica.aspx",
-      "data": "12/11/2026",
-      "hora": "08:10",
-      "ts": 1794471000000,
-      "favorito": false
-    },
-    {
       "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-STJ-e-CNJ-ampliam-acesso-a-Justica-F",
       "tag": "STJ",
       "titulo": "STJ e CNJ ampliam acesso à Justiça Federal em ações previdenciárias",
       "fonte": "STJ",
       "resumo": "STJ e CNJ ampliam acesso à Justiça Federal em ações previdenciárias",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/02122026-STJ-e-CNJ-ampliam-acesso-a-Justica-Federal-em-acoes-previdenciarias.aspx",
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
+      "favorito": false
+    },
+    {
+      "id": "Conjur_https://conjur.com.br/2026-dez-12/residente-nao-medico-segurado-facultativo-e-limites-da-contribuicao-previdencia",
+      "tag": "Conjur",
+      "titulo": "Residente não médico: segurado facultativo e limites da contribuição previdenciária",
+      "fonte": "Conjur",
+      "resumo": "A percepção de bolsa durante um programa de residência multiprofissional pode vir acompanhada de descontos previdenciários mensais, como se o profissional estivesse necessariamente vinculado ao Regime Geral de Previdência Social na condição de contribuinte individual. A prática, contudo, suscita uma",
+      "link": "https://conjur.com.br/2026-dez-12/residente-nao-medico-segurado-facultativo-e-limites-da-contribuicao-previdenciaria/",
       "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "hora": "18:17",
+      "ts": 1797099465000,
       "favorito": false
     },
     {
@@ -55,9 +43,9 @@
       "fonte": "STJ",
       "resumo": "Primeira Seção vai definir se incide contribuição previdenciária patronal no rateio do Fundeb e do Fundef",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-Primeira-Secao-vai-definir-se-incide-contribuicao-previdenciaria-patronal-no-rateio-do-Fundeb-e-do-Fundef.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -67,21 +55,21 @@
       "fonte": "STJ",
       "resumo": "STJ Notícias aborda efeitos de decisão do STF sobre separação obrigatória de bens para maiores de 70 anos",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-STJ-Noticias-aborda-efeitos-de-decisao-do-STF-sobre-separacao-obrigatoria-de-bens-para-maiores-de-70-anos.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
-      "id": "Agência Brasil / Saúde_https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/papai-noel-dos-correios-visita-criancas-em",
-      "tag": "Saúde",
-      "titulo": "Papai Noel dos Correios visita crianças em tratamento no Inca",
-      "fonte": "Agência Brasil / Saúde",
-      "resumo": "O Natal deste ano vai ser mais especial para um grupo de crianças no Rio de Janeiro.  Nesta quarta-feira (9), pequenos pacientes do Instituto Nacional de Câncer (Inca) receberam o Papai Noel dos Correios .   \n\n A visita ocorreu na unidade pediátrica do Hospital do Câncer, na Praça da Cruz Vermelha, ",
-      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/papai-noel-dos-correios-visita-criancas-em-tratamento-no-inca",
-      "data": "09/12/2026",
-      "hora": "16:36",
-      "ts": 1796844960000,
+      "id": "Agência Brasil / Política_https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fis",
+      "tag": "Política",
+      "titulo": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+      "fonte": "Agência Brasil / Política",
+      "resumo": "O presidente Luiz Inácio Lula da Silva defendeu, neste sábado (12), a proposta de emenda constitucional (PEC) do ajuste fiscal, aprovada em segundo turno pela Câmara dos Deputados na sexta-feira (11). Ele participou de   live  no youtube  com o deputado federal André Janones.   \n\n \n “Há algum tempo,",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
+      "data": "12/12/2026",
+      "hora": "13:06",
+      "ts": 1797091560000,
       "favorito": false
     },
     {
@@ -157,27 +145,15 @@
       "favorito": false
     },
     {
-      "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-Primeira-Secao-discute-se-exposicao-",
-      "tag": "STJ",
-      "titulo": "Primeira Seção discute se exposição à eletricidade ainda garante direito à aposentadoria especial",
-      "fonte": "STJ",
-      "resumo": "Primeira Seção discute se exposição à eletricidade ainda garante direito à aposentadoria especial",
-      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/12112026-Primeira-Secao-discute-se-exposicao-a-eletricidade-ainda-garante-direito-a-aposentadoria-especial.aspx",
-      "data": "12/11/2026",
-      "hora": "07:05",
-      "ts": 1794467100000,
-      "favorito": false
-    },
-    {
       "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-participa-do-Encontro-Nacional-d",
       "tag": "STJ",
       "titulo": "STJ participa do Encontro Nacional de Heteroidentificação",
       "fonte": "STJ",
       "resumo": "STJ participa do Encontro Nacional de Heteroidentificação",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-participa-do-Encontro-Nacional-de-Heteroidentificacao.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -187,9 +163,9 @@
       "fonte": "STJ",
       "resumo": "STJ suspende prazos processuais a partir de 20 de dezembro",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-suspende-prazos-processuais-a-partir-de-20-de-dezembro.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -199,9 +175,9 @@
       "fonte": "STJ",
       "resumo": "Júri condenou homem pelo homicídio, mas o absolveu do crime de organização criminosa. Quinta Turma considerou que absolvição pelo quesito genérico contrariou as provas dos autos.",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/11122026-STJ-determina-novo-juri-de-mandante-da-morte-de-psicologa-por-crime-de-organizacao-criminosa.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -211,9 +187,9 @@
       "fonte": "STJ",
       "resumo": "Novos servidores do STJ são recebidos em cerimônia de boas-vindas",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-Novos-servidores-do-STJ-sao-recebidos-em-cerimonia-de-boas-vindas.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -223,9 +199,9 @@
       "fonte": "STJ",
       "resumo": "STJ promove debate internacional sobre crédito público e crise empresarial",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-promove-debate-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -235,9 +211,9 @@
       "fonte": "STJ",
       "resumo": "STJ realiza seminário internacional sobre crédito público e crise empresarial",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/10122026-STJ-realiza-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -247,9 +223,9 @@
       "fonte": "STJ",
       "resumo": "STJ sedia encontro internacional pela proteção de crianças e adolescentes no ambiente digital",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/09122026-STJ-sedia-encontro-internacional-pela-protecao-de-criancas-e-adolescentes-no-ambiente-digital.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -259,9 +235,9 @@
       "fonte": "STJ",
       "resumo": "STJ Notícias destaca denúncia recebida contra magistrados por venda de decisões no TJMA",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/08122026-STJ-Noticias-destaca-denuncia-recebida-contra-magistrados-por-venda-de-decisoes-no-TJMA.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -271,9 +247,9 @@
       "fonte": "STJ",
       "resumo": "STJ sedia encontro internacional sobre proteção de crianças e adolescentes no ambiente digital promovido por PF e UNODC",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/07122026-STJ-sedia-encontro-internacional-sobre-protecao-de-criancas-e-adolescentes-no-ambiente-digital-promovido-por-PF.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -283,9 +259,9 @@
       "fonte": "STJ",
       "resumo": "Messod Azulay Neto e Paulo Sérgio Domingues completam quatro anos no STJ",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/06122026-Messod-Azulay-Neto-e-Paulo-Sergio-Domingues-completam-quatro-anos-no-STJ.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     },
     {
@@ -295,12 +271,36 @@
       "fonte": "STJ",
       "resumo": "Documentário inspirado em julgamento do STJ alerta sobre os perigos do excesso de peso no trânsito",
       "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Documentario-inspirado-em-julgamento-do-STJ-alerta-sobre-os-perigos-do-excesso-de-peso-no-transito.aspx",
-      "data": "12/12/2026",
-      "hora": "02:06",
-      "ts": 1797041175603,
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
+      "favorito": false
+    },
+    {
+      "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Novas-playlists-do-STJ-no-YouTube-ac",
+      "tag": "STJ",
+      "titulo": "Novas playlists do STJ no YouTube acompanham precedentes sob o regime da relevância",
+      "fonte": "STJ",
+      "resumo": "Novas playlists do STJ no YouTube acompanham precedentes sob o regime da relevância",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Novas-playlists-do-STJ-no-YouTube-acompanham-precedentes-sob-o-regime-da-relevancia.aspx",
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
+      "favorito": false
+    },
+    {
+      "id": "STJ_https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-STJ-esta-com-inscricoes-abertas-para",
+      "tag": "STJ",
+      "titulo": "STJ está com inscrições abertas para o seminário internacional sobre crédito público e crise empresarial",
+      "fonte": "STJ",
+      "resumo": "STJ está com inscrições abertas para o seminário internacional sobre crédito público e crise empresarial",
+      "link": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-STJ-esta-com-inscricoes-abertas-para-o-seminario-internacional-sobre-credito-publico-e-crise-empresarial.aspx",
+      "data": "13/12/2026",
+      "hora": "00:49",
+      "ts": 1797122981491,
       "favorito": false
     }
   ],
-  "atualizado": "12/12/2026 às 02:06",
+  "atualizado": "13/12/2026 às 00:49",
   "total": 25
 }
